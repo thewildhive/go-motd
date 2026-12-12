@@ -2,7 +2,12 @@
 
 A Go implementation of MOTD (Message of the Day) that displays system information and media service statistics with fast startup and native HTTP integrations.
 
-Status: maintained. The latest release is the supported version; the CLI, JSON configuration, exit behavior, and published artifact names follow Semantic Versioning.
+> [!IMPORTANT]
+> **go-motd is retired.** On Linux amd64 and arm64, [migrate to rust-motd](MIGRATION.md).
+> The command is still `motd`, but the package, signing keys and update channel
+> have changed. **APT users:** disable the old source before its metadata expires.
+> macOS and Windows have no Rust build. [Go v3.3.0](https://github.com/thewildhive/go-motd/releases/tag/v3.3.0)
+> remains available for reference without further updates or security fixes.
 
 ## Features
 
@@ -15,9 +20,9 @@ Status: maintained. The latest release is the supported version; the CLI, JSON c
 
 ## Installation
 
-- **Debian or Ubuntu (amd64/arm64):** [install `go-motd` with signed APT](INSTALL.md). The package installs `/usr/bin/motd`; use APT for updates.
-- **Moving from a standalone binary to APT:** [migrate the existing installation](Migrate.md) so login hooks run the package binary. Your JSON config stays in place.
-- **Standalone:** see the [Linux, macOS and Windows installation guide](docs/INSTALL.md#standalone-installation). These builds update with `motd self-update`.
+For new Linux installations, use the [rust-motd installation guide](https://github.com/calmcacil/rust-motd/blob/main/docs/INSTALL.md).
+For an existing installation, follow the [migration and rollback instructions](MIGRATION.md).
+The remaining Go documentation describes the retired implementation.
 
 ## Build
 

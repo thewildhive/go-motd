@@ -1,5 +1,8 @@
 # Install go-motd with APT
 
+> **Historical instructions.** This APT source is retired. [Migrate to rust-motd](MIGRATION.md)
+> or disable the old source to prevent expired metadata errors.
+
 The signed APT repository supports Debian and Ubuntu on **amd64 and arm64**.
 The package is named `go-motd`; the command is `motd`, installed at `/usr/bin/motd`.
 

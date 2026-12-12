@@ -1,5 +1,8 @@
 # Installation Guide
 
+> **Historical instructions.** Go releases are retired. See the
+> [Linux migration guide and platform support notes](../MIGRATION.md).
+
 ## Debian and Ubuntu (v3+)
 
 On amd64 and arm64, follow the [signed APT installation guide](../INSTALL.md).
