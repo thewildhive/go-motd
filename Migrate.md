@@ -1,5 +1,8 @@
 # Migrate to Debian packages
 
+> **Historical instructions for Go only.** Do not use the cleanup below to
+> switch to Rust. [Back up your installation and migrate to rust-motd](MIGRATION.md).
+
 Use this guide on Debian/Ubuntu amd64 or arm64 to replace a standalone `motd`
 installation with the `go-motd` package and receive updates through APT.
 The cleanup deletes the old binary without making a backup. Configuration at

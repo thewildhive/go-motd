@@ -2,13 +2,14 @@
 
 ## Supported versions
 
-Security fixes target the latest stable release. Fixes and release metadata go through pull requests against protected `main`.
+No Go release receives security fixes. Linux amd64 and arm64 users should
+[migrate to rust-motd](MIGRATION.md).
 
 ## Reporting a vulnerability
 
 Use [GitHub private vulnerability reporting](https://github.com/thewildhive/go-motd/security/advisories/new). If it is unavailable, contact the maintainers privately through the contact information on the repository profile. Do not open a public issue for a suspected vulnerability.
 
-Include a clear description, affected version, reproduction steps or proof of concept, and any suggested mitigation. We will acknowledge reports within seven days and coordinate disclosure after a fix is available.
+Include a clear description, affected version, reproduction steps or proof of concept, and any suggested mitigation.
 
 ## Release integrity
 
